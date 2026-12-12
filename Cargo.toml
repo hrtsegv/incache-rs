@@ -1,0 +1,16 @@
+[package]
+name = "incache"
+version = "0.1.0"
+edition = "2021"
+description = "Simple, fast, concurrent in-memory cache"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/hrtsegv/incache"
+keywords = ["cache", "lru", "lfu", "ttl", "concurrent"]
+categories = ["caching", "data-structures"]
+
+[dependencies]
+
+[[bench]]
+name = "cache"
+harness = false
